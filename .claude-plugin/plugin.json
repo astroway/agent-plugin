@@ -1,11 +1,11 @@
 {
   "name": "astroway",
   "displayName": "AstroWay",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Teaches your coding agent to build on the AstroWay astrology API: which endpoint answers which question, which hosted MCP server to connect, the birth data it must ask for, what each call costs, and the REST contract for app code. Connects the keyless docs server and, with your key, one subject server.",
   "author": {
     "name": "AstroWay",
-    "email": "astroway.info@gmail.com",
+    "email": "api@astroway.info",
     "url": "https://api.astroway.info"
   },
   "homepage": "https://api.astroway.info/en/agent-setup/claude-code/",

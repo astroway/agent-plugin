@@ -1,0 +1,28 @@
+{
+  "name": "astroway-charts",
+  "displayName": "AstroWay Charts",
+  "version": "1.0.0",
+  "description": "Birth charts, places to live and the Moon calendar, calculated by AstroWay and explained by Claude. Three skills that ask for the right birth data, take every position from a calculation and say what is uncertain.",
+  "author": {
+    "name": "AstroWay",
+    "email": "api@astroway.info",
+    "url": "https://api.astroway.info"
+  },
+  "homepage": "https://api.astroway.info/en/agent-setup/",
+  "repository": "https://github.com/astroway/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "birth-chart",
+    "natal-chart",
+    "astrocartography",
+    "moon-phase",
+    "moon-calendar",
+    "retrograde"
+  ],
+  "documentationUrl": "https://api.astroway.info/en/agent-setup/",
+  "supportUrl": "https://api.astroway.info/en/contact/",
+  "privacyPolicyUrl": "https://api.astroway.info/en/privacy/",
+  "termsOfServiceUrl": "https://api.astroway.info/en/terms/",
+  "icon": "./assets/logo.png"
+}

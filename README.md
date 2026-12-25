@@ -8,6 +8,8 @@ One install gives the agent:
 - **The docs server**, `https://mcp.astroway.info/mcp/docs`, with no key: `find_endpoint` returns the method, URL, credit cost and required fields of any of the API's operations, so the agent looks things up instead of guessing.
 - **One subject server with your key**, for real calculations: natal charts, transits, Vedic, BaZi, Human Design, tarot, numerology and the rest.
 
+Want readings rather than code? [AstroWay Charts](plugins/astroway-charts/) is a second plugin in this repository: birth charts, places to live and the Moon calendar, with a sign-in instead of a key.
+
 ## Install in Claude Code
 
 ```

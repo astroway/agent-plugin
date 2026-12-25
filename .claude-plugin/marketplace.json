@@ -2,7 +2,7 @@
   "name": "astroway",
   "owner": {
     "name": "AstroWay",
-    "email": "astroway.info@gmail.com"
+    "email": "api@astroway.info"
   },
   "description": "AstroWay plugins for Claude Code.",
   "plugins": [
@@ -28,6 +28,15 @@
         "transits"
       ],
       "homepage": "https://api.astroway.info/en/agent-setup/claude-code/",
+      "repository": "https://github.com/astroway/agent-plugin",
+      "license": "MIT"
+    },
+    {
+      "name": "astroway-charts",
+      "source": "./plugins/astroway-charts",
+      "description": "Birth charts, places to live and the Moon calendar, calculated by AstroWay and explained by Claude. Signs in to an AstroWay account, no key to paste.",
+      "category": "lifestyle",
+      "homepage": "https://api.astroway.info/en/agent-setup/",
       "repository": "https://github.com/astroway/agent-plugin",
       "license": "MIT"
     }
